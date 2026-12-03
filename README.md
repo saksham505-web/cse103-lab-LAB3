@@ -35,7 +35,7 @@ cse103-lab-LAB3/
 ```bash
 git clone https://github.com/saksham505-web/cse103-lab-LAB3.git
 cd cse103-lab-LAB3
-python3 main.py
+python3 src/main.py
 ```
 
 ## Key Learning Outcomes
